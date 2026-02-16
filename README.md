@@ -4,11 +4,13 @@ A simple, interactive To-Do List application built with HTML, CSS, and JavaScrip
 This project helps users manage daily tasks efficiently with a clean, minimal, and responsive design.
 
 ---
+
 ## 📸 Preview
 
 <p align="center">
   <img src="To-Do List.png" width="600">
 </p>
+
 ---
 
 ## 📌 Features
