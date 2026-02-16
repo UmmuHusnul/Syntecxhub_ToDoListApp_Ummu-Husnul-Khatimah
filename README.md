@@ -38,8 +38,8 @@ This project helps users manage daily tasks efficiently with a clean, minimal, a
 
 ## 🛠 Tech Stack
 
-- HTML5  
-- CSS3  
+- HTML
+- CSS
 - JavaScript 
 - LocalStorage API 
 
